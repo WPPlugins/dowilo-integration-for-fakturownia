@@ -1,0 +1,1147 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+#. Plugin Name of the plugin
+#: dowilo-integration-for-fakturownia.php
+msgid "Dowilo Integration for Fakturownia"
+msgstr ""
+
+#. Description of the plugin
+#: dowilo-integration-for-fakturownia.php
+msgid ""
+"Issue Fakturownia VAT invoices from WooCommerce orders, keep client cards "
+"tidy and collect a tax ID at checkout."
+msgstr ""
+
+#. Author of the plugin
+#: dowilo-integration-for-fakturownia.php
+msgid "Dowilo"
+msgstr ""
+
+#: src/Account/Downloads.php:44
+msgid "Download invoice"
+msgstr ""
+
+#: src/Admin/Ajax.php:42 src/Admin/Ajax.php:80 src/Admin/OrderTaxId.php:104
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/Ajax.php:48 src/Documents/PdfDownload.php:73
+msgid "Order not found."
+msgstr ""
+
+#: src/Admin/Ajax.php:92 src/Settings/Sanitizer.php:164
+msgid ""
+"The subdomain may contain only letters, digits and hyphens, for example "
+"“mycompany”."
+msgstr ""
+
+#: src/Admin/Ajax.php:101
+msgid "The connection works."
+msgstr ""
+
+#: src/Admin/OrderBox.php:42 src/Admin/OrderList.php:43
+#: src/Settings/Page.php:50 src/Settings/Page.php:51 src/Settings/Page.php:168
+msgid "Fakturownia"
+msgstr ""
+
+#: src/Admin/OrderBox.php:69
+msgid "Creating the invoice…"
+msgstr ""
+
+#: src/Admin/OrderBox.php:70
+msgid "The invoice could not be created."
+msgstr ""
+
+#: src/Admin/OrderBox.php:94
+msgid "Save the order first. Then you can create the invoice here."
+msgstr ""
+
+#: src/Admin/OrderBox.php:120
+msgid "Invoice issued"
+msgstr ""
+
+#: src/Admin/OrderBox.php:124
+msgid "The totals differ"
+msgstr ""
+
+#. translators: 1: order total, 2: invoice total, 3: difference
+#: src/Admin/OrderBox.php:128
+#, php-format
+msgid "Order: %1$s · Invoice: %2$s · Difference: %3$s"
+msgstr ""
+
+#: src/Admin/OrderBox.php:134
+msgid "Please check the invoice in Fakturownia."
+msgstr ""
+
+#: src/Admin/OrderBox.php:138
+msgid "Download PDF"
+msgstr ""
+
+#: src/Admin/OrderBox.php:142
+msgid "Open in Fakturownia"
+msgstr ""
+
+#: src/Admin/OrderBox.php:155
+msgid "Connect your Fakturownia account first."
+msgstr ""
+
+#: src/Admin/OrderBox.php:156
+msgid "Open the settings"
+msgstr ""
+
+#: src/Admin/OrderBox.php:164
+msgid "No invoice yet"
+msgstr ""
+
+#: src/Admin/OrderBox.php:167
+msgid "The last attempt failed"
+msgstr ""
+
+#. translators: %d: number of automatic repeats planned so far
+#: src/Admin/OrderBox.php:172
+#, php-format
+msgid "%d automatic repeat has been planned."
+msgid_plural "%d automatic repeats have been planned."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/OrderBox.php:180
+msgid "Invoice details"
+msgstr ""
+
+#: src/Admin/OrderBox.php:184
+msgid "Paid amount"
+msgstr ""
+
+#: src/Admin/OrderBox.php:192
+msgid "Issue date"
+msgstr ""
+
+#: src/Admin/OrderBox.php:193
+msgid "Sale date"
+msgstr ""
+
+#: src/Admin/OrderBox.php:194 src/Settings/Page.php:488
+msgid "Payment deadline"
+msgstr ""
+
+#: src/Admin/OrderBox.php:196
+msgid "Note"
+msgstr ""
+
+#: src/Admin/OrderBox.php:201
+msgid "Try again"
+msgstr ""
+
+#: src/Admin/OrderBox.php:201
+msgid "Create invoice"
+msgstr ""
+
+#: src/Admin/OrderList.php:108
+msgid "No invoice"
+msgstr ""
+
+#: src/Admin/OrderList.php:118
+msgid "Download the PDF (the totals differ from the order)"
+msgstr ""
+
+#: src/Admin/OrderList.php:118
+msgid "Download the PDF"
+msgstr ""
+
+#: src/Admin/OrderTaxId.php:47 src/Checkout/ClassicCheckout.php:91
+#: src/Customer/TaxIdSync.php:67
+msgid "Tax ID (NIP)"
+msgstr ""
+
+#: src/Admin/ProBanner.php:93
+msgid ""
+"More features and Fakturownia ⇄ WooCommerce automation in the Pro version"
+msgstr ""
+
+#: src/Admin/ProBanner.php:94
+msgid ""
+"Invoices, proforma invoices, receipts and corrections issued automatically, "
+"the PDF sent by e-mail, warehouse sync and EU VAT rules."
+msgstr ""
+
+#: src/Admin/ProBanner.php:97 src/Admin/ProPreview.php:103
+msgid "See the Pro version"
+msgstr ""
+
+#: src/Admin/ProBanner.php:99
+msgid "Remind me in a month"
+msgstr ""
+
+#: src/Admin/ProBanner.php:100
+msgid "Do not show again"
+msgstr ""
+
+#: src/Admin/ProPreview.php:48
+msgid "Pro version"
+msgstr ""
+
+#: src/Admin/ProPreview.php:77
+msgid ""
+"Automation, proforma invoices, receipts, bills, corrections, sending the PDF "
+"by e-mail and many more features"
+msgstr ""
+
+#: src/Admin/ProPreview.php:92
+msgid ""
+"GTU code, PKWiU, unit of measure, lump sum rate and Fakturownia product ID"
+msgstr ""
+
+#: src/Api/Client.php:191
+msgid "Fakturownia did not return a PDF file."
+msgstr ""
+
+#: src/Api/Client.php:228
+msgid "Fakturownia sent an answer that could not be read."
+msgstr ""
+
+#: src/Api/Client.php:245 src/Documents/InvoiceService.php:67
+msgid ""
+"Please enter the API token and the subdomain of your Fakturownia account "
+"first."
+msgstr ""
+
+#. translators: %s: technical reason, for example "cURL error 28"
+#: src/Api/Client.php:279
+#, php-format
+msgid "Could not reach Fakturownia (%s)."
+msgstr ""
+
+#: src/Api/Client.php:313
+msgid "Fakturownia did not accept the API token or the subdomain."
+msgstr ""
+
+#: src/Api/Client.php:317
+msgid ""
+"Fakturownia is receiving too many requests. The request will be repeated "
+"automatically."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: src/Api/Client.php:327
+#, php-format
+msgid "Fakturownia answered with status %d."
+msgstr ""
+
+#. translators: %d: position number on the invoice
+#: src/Api/Client.php:360 src/Documents/InvoiceBuilder.php:214
+#, php-format
+msgid "Position %d"
+msgstr ""
+
+#: src/Checkout/BlocksCheckout.php:51
+msgid "Tax ID (NIP) for the invoice"
+msgstr ""
+
+#: src/Checkout/BlocksCheckout.php:99 src/Checkout/ClassicCheckout.php:184
+msgid "The tax ID (NIP) looks incorrect. Please check it and try again."
+msgstr ""
+
+#: src/Checkout/ClassicCheckout.php:92
+msgid "e.g. 1234567890"
+msgstr ""
+
+#: src/Checkout/ClassicCheckout.php:137 src/Settings/Page.php:613
+msgid "I want an invoice"
+msgstr ""
+
+#: src/Checkout/ClassicCheckout.php:172
+msgid "Please enter the tax ID (NIP) for the invoice."
+msgstr ""
+
+#. translators: %s: tax ID (NIP)
+#: src/Checkout/TaxIdDisplay.php:51
+#, php-format
+msgid "NIP: %s"
+msgstr ""
+
+#: src/Clients/Resolver.php:62
+msgid "The order has neither a billing name nor a company name."
+msgstr ""
+
+#: src/Clients/Resolver.php:111
+msgid "Fakturownia created the client but did not return its ID."
+msgstr ""
+
+#: src/Documents/InvoiceBuilder.php:263
+msgid "Shipping"
+msgstr ""
+
+#: src/Documents/InvoiceService.php:73
+msgid "An invoice for this order is being created right now."
+msgstr ""
+
+#: src/Documents/InvoiceService.php:82
+msgid "This order already has an invoice."
+msgstr ""
+
+#: src/Documents/InvoiceService.php:126
+msgid "Fakturownia did not return an invoice ID."
+msgstr ""
+
+#. translators: %s: error message returned by Fakturownia
+#: src/Documents/InvoiceService.php:150
+#, php-format
+msgid "Fakturownia invoice could not be created: %s"
+msgstr ""
+
+#. translators: 1: invoice number, 2: order total, 3: invoice total
+#: src/Documents/InvoiceService.php:199
+#, php-format
+msgid ""
+"Fakturownia invoice created: %1$s. The totals differ: order %2$s, invoice "
+"%3$s."
+msgstr ""
+
+#. translators: %s: invoice number
+#: src/Documents/InvoiceService.php:207
+#, php-format
+msgid "Fakturownia invoice created: %s"
+msgstr ""
+
+#: src/Documents/Payments.php:44
+msgid "Transfer"
+msgstr ""
+
+#: src/Documents/PdfDownload.php:81
+msgid "You are not allowed to download this document."
+msgstr ""
+
+#: src/Documents/PdfDownload.php:85
+msgid "This order has no invoice yet."
+msgstr ""
+
+#: src/Documents/PdfDownload.php:126
+msgid "This link has expired. Please go back and try again."
+msgstr ""
+
+#: src/Documents/Placeholders.php:26
+msgid "order number"
+msgstr ""
+
+#: src/Documents/Placeholders.php:27
+msgid "internal order ID"
+msgstr ""
+
+#: src/Documents/Placeholders.php:28
+msgid "order date"
+msgstr ""
+
+#: src/Documents/Placeholders.php:29
+msgid "order total"
+msgstr ""
+
+#: src/Documents/Placeholders.php:30
+msgid "customer name"
+msgstr ""
+
+#: src/Documents/Placeholders.php:31
+msgid "customer e-mail"
+msgstr ""
+
+#: src/Documents/Placeholders.php:32
+msgid "customer phone"
+msgstr ""
+
+#: src/Documents/Placeholders.php:33
+msgid "company name"
+msgstr ""
+
+#: src/Documents/Placeholders.php:34
+msgid "tax ID"
+msgstr ""
+
+#: src/Documents/Placeholders.php:35
+msgid "payment method"
+msgstr ""
+
+#: src/Documents/Placeholders.php:36
+msgid "shipping method"
+msgstr ""
+
+#: src/Plugin.php:82
+msgid ""
+"Dowilo Integration for Fakturownia needs WooCommerce. Please install and "
+"activate WooCommerce."
+msgstr ""
+
+#: src/Settings/Page.php:104
+msgid "Testing…"
+msgstr ""
+
+#: src/Settings/Page.php:105
+msgid "The test could not be completed."
+msgstr ""
+
+#: src/Settings/Page.php:118
+msgid "Connection"
+msgstr ""
+
+#: src/Settings/Page.php:119
+msgid "Invoices"
+msgstr ""
+
+#: src/Settings/Page.php:120
+msgid "Taxes"
+msgstr ""
+
+#: src/Settings/Page.php:121
+msgid "Checkout"
+msgstr ""
+
+#: src/Settings/Page.php:128 src/Settings/Page.php:632
+msgid "Advanced"
+msgstr ""
+
+#: src/Settings/Page.php:173
+msgid "Fakturownia for WooCommerce"
+msgstr ""
+
+#: src/Settings/Page.php:174
+msgid "Issue invoices in Fakturownia straight from your orders."
+msgstr ""
+
+#: src/Settings/Page.php:178
+msgid "Documentation"
+msgstr ""
+
+#: src/Settings/Page.php:181
+msgid "Account details saved"
+msgstr ""
+
+#: src/Settings/Page.php:181
+msgid "Not connected yet"
+msgstr ""
+
+#: src/Settings/Page.php:189
+msgid "Fakturownia settings"
+msgstr ""
+
+#: src/Settings/Page.php:206 src/Settings/ProPreview.php:366
+msgid "Pro"
+msgstr ""
+
+#: src/Settings/Page.php:239 src/Settings/ProPreview.php:402
+msgid "Save changes"
+msgstr ""
+
+#. translators: %s: link to the WooCommerce tax settings
+#: src/Settings/Page.php:262
+#, php-format
+msgid ""
+"Your prices are entered with tax included. Invoice totals are most accurate "
+"when prices are entered without tax. You can change this in %s."
+msgstr ""
+
+#: src/Settings/Page.php:263
+msgid "WooCommerce → Settings → Tax"
+msgstr ""
+
+#. translators: 1: number of decimal places, 2: link to the WooCommerce settings
+#: src/Settings/Page.php:273
+#, php-format
+msgid ""
+"Prices are shown with %1$d decimal places. Invoices need 2 decimal places to "
+"match your orders. You can change this in %2$s."
+msgstr ""
+
+#: src/Settings/Page.php:275 src/Settings/Page.php:564
+msgid "WooCommerce → Settings → General"
+msgstr ""
+
+#: src/Settings/Page.php:413
+msgid "Connect your Fakturownia account"
+msgstr ""
+
+#: src/Settings/Page.php:414
+msgid ""
+"Invoices are created in the Fakturownia account that belongs to the API "
+"token you enter here."
+msgstr ""
+
+#: src/Settings/Page.php:421
+msgid "API token"
+msgstr ""
+
+#: src/Settings/Page.php:422
+msgid ""
+"You can find it in Fakturownia under Settings → Account settings → "
+"Integration → API authorization code."
+msgstr ""
+
+#: src/Settings/Page.php:432
+msgid "Token saved. Leave empty to keep it."
+msgstr ""
+
+#: src/Settings/Page.php:437
+msgid "Remove the saved token"
+msgstr ""
+
+#: src/Settings/Page.php:442
+msgid "Subdomain"
+msgstr ""
+
+#: src/Settings/Page.php:443
+msgid ""
+"The part of your account address before .fakturownia.pl. For https://"
+"example.fakturownia.pl/ enter: example"
+msgstr ""
+
+#: src/Settings/Page.php:456
+msgid "Company ID"
+msgstr ""
+
+#: src/Settings/Page.php:457
+msgid ""
+"Optional. Needed only when your Fakturownia account contains several "
+"companies. The ID is visible in the address while you edit the company in "
+"Fakturownia."
+msgstr ""
+
+#: src/Settings/Page.php:469
+msgid "Test connection"
+msgstr ""
+
+#: src/Settings/Page.php:471
+msgid ""
+"The test uses the values currently typed in the fields. Nothing is created "
+"in Fakturownia."
+msgstr ""
+
+#: src/Settings/Page.php:482
+msgid "Invoice defaults"
+msgstr ""
+
+#: src/Settings/Page.php:483
+msgid ""
+"These values are used for every new invoice. Dates, the paid amount and the "
+"note can still be changed for each order."
+msgstr ""
+
+#: src/Settings/Page.php:489
+msgid "Number of days after the issue date."
+msgstr ""
+
+#: src/Settings/Page.php:500
+msgid "Place of issue"
+msgstr ""
+
+#: src/Settings/Page.php:501
+msgid "Printed on the invoice, for example the city of your company."
+msgstr ""
+
+#: src/Settings/Page.php:506
+msgid "Invoice language"
+msgstr ""
+
+#: src/Settings/Page.php:508
+msgid "Match the customer’s country"
+msgstr ""
+
+#: src/Settings/Page.php:509
+msgid "Always use the language below"
+msgstr ""
+
+#: src/Settings/Page.php:514 src/Settings/ProPreview.php:61
+msgid "Polish"
+msgstr ""
+
+#: src/Settings/Page.php:515 src/Settings/ProPreview.php:62
+msgid "English"
+msgstr ""
+
+#: src/Settings/Page.php:516 src/Settings/ProPreview.php:63
+msgid "English (UK)"
+msgstr ""
+
+#: src/Settings/Page.php:517 src/Settings/ProPreview.php:64
+msgid "Arabic"
+msgstr ""
+
+#: src/Settings/Page.php:518 src/Settings/ProPreview.php:65
+msgid "Chinese"
+msgstr ""
+
+#: src/Settings/Page.php:519 src/Settings/ProPreview.php:66
+msgid "Czech"
+msgstr ""
+
+#: src/Settings/Page.php:520 src/Settings/ProPreview.php:67
+msgid "German"
+msgstr ""
+
+#: src/Settings/Page.php:521 src/Settings/ProPreview.php:68
+msgid "Spanish"
+msgstr ""
+
+#: src/Settings/Page.php:522 src/Settings/ProPreview.php:69
+msgid "Estonian"
+msgstr ""
+
+#: src/Settings/Page.php:523 src/Settings/ProPreview.php:70
+msgid "Persian"
+msgstr ""
+
+#: src/Settings/Page.php:524 src/Settings/ProPreview.php:71
+msgid "French"
+msgstr ""
+
+#: src/Settings/Page.php:525 src/Settings/ProPreview.php:72
+msgid "Hungarian"
+msgstr ""
+
+#: src/Settings/Page.php:526 src/Settings/ProPreview.php:73
+msgid "Croatian"
+msgstr ""
+
+#: src/Settings/Page.php:527 src/Settings/ProPreview.php:74
+msgid "Italian"
+msgstr ""
+
+#: src/Settings/Page.php:528 src/Settings/ProPreview.php:75
+msgid "Dutch"
+msgstr ""
+
+#: src/Settings/Page.php:529 src/Settings/ProPreview.php:76
+msgid "Russian"
+msgstr ""
+
+#: src/Settings/Page.php:530 src/Settings/ProPreview.php:77
+msgid "Slovak"
+msgstr ""
+
+#: src/Settings/Page.php:531 src/Settings/ProPreview.php:78
+msgid "Slovenian"
+msgstr ""
+
+#: src/Settings/Page.php:532 src/Settings/ProPreview.php:79
+msgid "Turkish"
+msgstr ""
+
+#: src/Settings/Page.php:534
+msgid "Fixed language"
+msgstr ""
+
+#: src/Settings/Page.php:541
+msgid "Default note"
+msgstr ""
+
+#: src/Settings/Page.php:543
+msgid ""
+"Printed in the description of the invoice. These tags are replaced with "
+"order data:"
+msgstr ""
+
+#: src/Settings/Page.php:555
+msgid "VAT rates"
+msgstr ""
+
+#: src/Settings/Page.php:556
+msgid ""
+"Standard rates (23%, 8%, 5%) are taken from the tax WooCommerce charged. Use "
+"the lists below for the other cases."
+msgstr ""
+
+#. translators: %s: link to the WooCommerce tax settings
+#: src/Settings/Page.php:563
+#, php-format
+msgid ""
+"Taxes are switched off in WooCommerce, so every invoice line is issued as "
+"VAT-exempt (zw). To invoice with VAT rates, enable taxes in %s."
+msgstr ""
+
+#: src/Settings/Page.php:569
+msgid "— None —"
+msgstr ""
+
+#: src/Settings/Page.php:576
+msgid "Tax class issued as 0%"
+msgstr ""
+
+#: src/Settings/Page.php:576
+msgid "For example books or exported goods."
+msgstr ""
+
+#: src/Settings/Page.php:577
+msgid "Tax class issued as exempt (zw)"
+msgstr ""
+
+#: src/Settings/Page.php:577
+msgid "Goods and services exempt from VAT."
+msgstr ""
+
+#: src/Settings/Page.php:578
+msgid "Tax class issued as not subject to VAT (np)"
+msgstr ""
+
+#: src/Settings/Page.php:578
+msgid "For example services provided outside the EU."
+msgstr ""
+
+#: src/Settings/Page.php:582
+msgid "Legal basis of the exemption"
+msgstr ""
+
+#: src/Settings/Page.php:583
+msgid ""
+"Printed on invoices that contain an exempt (zw) line, for example “Art. 43 "
+"ust. 1 pkt 29 ustawy o VAT”."
+msgstr ""
+
+#: src/Settings/Page.php:595
+msgid "Tax ID at checkout"
+msgstr ""
+
+#: src/Settings/Page.php:596
+msgid ""
+"Customers can enter their NIP (tax ID) when they order. If another plugin "
+"already adds a tax ID field, that field is used instead."
+msgstr ""
+
+#: src/Settings/Page.php:601
+msgid "Tax ID field"
+msgstr ""
+
+#: src/Settings/Page.php:603
+msgid "Always visible"
+msgstr ""
+
+#: src/Settings/Page.php:604
+msgid "Visible after the customer ticks “I want an invoice”"
+msgstr ""
+
+#: src/Settings/Page.php:606
+msgid ""
+"The tick box works in the classic checkout. The block checkout always shows "
+"the field."
+msgstr ""
+
+#: src/Settings/Page.php:611
+msgid "Tick box text"
+msgstr ""
+
+#: src/Settings/Page.php:612
+msgid "Leave empty to use “I want an invoice”."
+msgstr ""
+
+#: src/Settings/Page.php:616
+msgid "Required"
+msgstr ""
+
+#: src/Settings/Page.php:616
+msgid "The customer must enter a tax ID"
+msgstr ""
+
+#: src/Settings/Page.php:619
+msgid "Format check"
+msgstr ""
+
+#: src/Settings/Page.php:620
+msgid "Check that the tax ID looks valid"
+msgstr ""
+
+#: src/Settings/Page.php:621
+msgid ""
+"A Polish NIP must have 10 digits. Numbers with a foreign country prefix, for "
+"example DE123456789, are accepted."
+msgstr ""
+
+#: src/Settings/Page.php:633
+msgid "Troubleshooting and clean-up options."
+msgstr ""
+
+#: src/Settings/Page.php:638
+msgid "Detailed log"
+msgstr ""
+
+#: src/Settings/Page.php:639
+msgid "Write every request to the log"
+msgstr ""
+
+#: src/Settings/Page.php:640
+msgid ""
+"Entries appear under WooCommerce → Status → Logs, source “dowilo-"
+"fakturownia”. They contain order and customer data, so switch this off when "
+"you are done."
+msgstr ""
+
+#: src/Settings/Page.php:645
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: src/Settings/Page.php:646
+msgid "Also remove invoice links from orders"
+msgstr ""
+
+#: src/Settings/Page.php:647
+msgid ""
+"Settings are always removed. Invoices already issued stay in Fakturownia. If "
+"this is ticked, the invoice number saved on each order is deleted too."
+msgstr ""
+
+#: src/Settings/ProPreview.php:37
+msgid "All orders"
+msgstr ""
+
+#: src/Settings/ProPreview.php:38
+msgid "Only orders with a tax ID"
+msgstr ""
+
+#: src/Settings/ProPreview.php:39
+msgid "Only orders without a tax ID"
+msgstr ""
+
+#: src/Settings/ProPreview.php:48
+msgid "order statuses"
+msgstr ""
+
+#: src/Settings/ProPreview.php:53
+msgid "which orders"
+msgstr ""
+
+#: src/Settings/ProPreview.php:85
+msgid "Issue invoices automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:89
+msgid "Invoice"
+msgstr ""
+
+#: src/Settings/ProPreview.php:90
+msgid "The invoice is issued when the order gets one of these statuses."
+msgstr ""
+
+#: src/Settings/ProPreview.php:93
+msgid "E-mail the invoice to the customer after it is issued automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:99
+msgid "Issue proforma invoices automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:102
+msgid "Proforma"
+msgstr ""
+
+#: src/Settings/ProPreview.php:105
+msgid ""
+"E-mail the proforma invoice to the customer after it is issued automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:111
+msgid "Issue receipts automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:114
+msgid "Receipt"
+msgstr ""
+
+#: src/Settings/ProPreview.php:117
+msgid "E-mail the receipt to the customer after it is issued automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:123
+msgid "Issue bills automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:126 src/Settings/ProPreview.php:196
+msgid "Bill"
+msgstr ""
+
+#: src/Settings/ProPreview.php:129
+msgid "E-mail the bill to the customer after it is issued automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:135
+msgid "Issue a correction automatically when an order is refunded"
+msgstr ""
+
+#: src/Settings/ProPreview.php:136
+msgid "Needs an invoice for the order. Each refund gets its own correction."
+msgstr ""
+
+#: src/Settings/ProPreview.php:141
+msgid "E-mail the correction to the customer after it is issued automatically"
+msgstr ""
+
+#: src/Settings/ProPreview.php:142
+msgid ""
+"The wording of every document e-mail can be changed in WooCommerce under "
+"Settings, E-mails."
+msgstr ""
+
+#: src/Settings/ProPreview.php:148
+msgid "Automation"
+msgstr ""
+
+#: src/Settings/ProPreview.php:149
+msgid ""
+"Documents can be issued on their own when an order reaches a status. Every "
+"document is issued once per order."
+msgstr ""
+
+#: src/Settings/ProPreview.php:153
+msgid "Documents"
+msgstr ""
+
+#: src/Settings/ProPreview.php:154
+msgid ""
+"Settings of the documents the Pro version issues. Placeholders for the "
+"notes: {order_number}, {order_date}, {customer_name}, {shop_name}."
+msgstr ""
+
+#: src/Settings/ProPreview.php:158
+msgid "Note added to every document"
+msgstr ""
+
+#: src/Settings/ProPreview.php:159
+msgid ""
+"Added below the note of the invoice, proforma invoice, receipt and bill. The "
+"same placeholders work here."
+msgstr ""
+
+#: src/Settings/ProPreview.php:164
+msgid "Lump sum (ryczałt): add a rate to invoice lines"
+msgstr ""
+
+#: src/Settings/ProPreview.php:165
+msgid ""
+"A rate field appears on every product and variation. The rate is sent in "
+"addition to the VAT rate."
+msgstr ""
+
+#: src/Settings/ProPreview.php:170
+msgid "Default lump sum rate"
+msgstr ""
+
+#: src/Settings/ProPreview.php:172
+msgid "No default rate"
+msgstr ""
+
+#: src/Settings/ProPreview.php:183
+msgid "Used for products that have no rate of their own."
+msgstr ""
+
+#: src/Settings/ProPreview.php:188
+msgid "Correction reason"
+msgstr ""
+
+#: src/Settings/ProPreview.php:193
+msgid "Document when WooCommerce taxes are switched off"
+msgstr ""
+
+#: src/Settings/ProPreview.php:195
+msgid "Invoice without VAT"
+msgstr ""
+
+#: src/Settings/ProPreview.php:198
+msgid ""
+"Chooses what the invoice button and the automatic invoice issue for orders "
+"without VAT."
+msgstr ""
+
+#: src/Settings/ProPreview.php:203
+msgid "Proforma invoice: payment deadline (days)"
+msgstr ""
+
+#: src/Settings/ProPreview.php:208
+msgid "Proforma invoice: note"
+msgstr ""
+
+#: src/Settings/ProPreview.php:209
+msgid "Leave empty to use the note of the invoices."
+msgstr ""
+
+#: src/Settings/ProPreview.php:214
+msgid "Receipt: payment deadline (days)"
+msgstr ""
+
+#: src/Settings/ProPreview.php:219
+msgid "Receipt: language"
+msgstr ""
+
+#: src/Settings/ProPreview.php:221
+msgid "By the customer country"
+msgstr ""
+
+#: src/Settings/ProPreview.php:222
+msgid "Always the language chosen below"
+msgstr ""
+
+#: src/Settings/ProPreview.php:228
+msgid "Receipt: chosen language"
+msgstr ""
+
+#: src/Settings/ProPreview.php:234
+msgid "Receipt: note"
+msgstr ""
+
+#: src/Settings/ProPreview.php:239
+msgid "Default unit of measure"
+msgstr ""
+
+#: src/Settings/ProPreview.php:240
+msgid "Sent with each line unless the product has its own unit."
+msgstr ""
+
+#: src/Settings/ProPreview.php:246
+msgid "EU VAT"
+msgstr ""
+
+#: src/Settings/ProPreview.php:247
+msgid "Rules for buyers from other EU countries."
+msgstr ""
+
+#: src/Settings/ProPreview.php:251
+msgid "Check EU VAT numbers in VIES"
+msgstr ""
+
+#: src/Settings/ProPreview.php:252
+msgid ""
+"The number is sent to the European Commission VIES service when an EU buyer "
+"gives one."
+msgstr ""
+
+#: src/Settings/ProPreview.php:257
+msgid "When VIES does not answer"
+msgstr ""
+
+#: src/Settings/ProPreview.php:259
+msgid "Accept the order and charge VAT"
+msgstr ""
+
+#: src/Settings/ProPreview.php:260
+msgid "Do not accept the order"
+msgstr ""
+
+#: src/Settings/ProPreview.php:262
+msgid "Applies to buyers who gave a VAT number that could not be checked."
+msgstr ""
+
+#: src/Settings/ProPreview.php:267
+msgid "Reverse charge for EU companies with a valid VAT number"
+msgstr ""
+
+#: src/Settings/ProPreview.php:268
+msgid ""
+"Takes VAT off the order at checkout and marks the document as reverse "
+"charge. Needs the VIES check."
+msgstr ""
+
+#: src/Settings/ProPreview.php:273
+msgid "Reverse charge legal basis"
+msgstr ""
+
+#: src/Settings/ProPreview.php:274
+msgid "Printed on the document, for example the article of the VAT act."
+msgstr ""
+
+#: src/Settings/ProPreview.php:279
+msgid "OSS: mark documents for consumers in other EU countries"
+msgstr ""
+
+#: src/Settings/ProPreview.php:280
+msgid ""
+"Consumers from other EU countries get the OSS procedure on the document."
+msgstr ""
+
+#: src/Settings/ProPreview.php:285
+msgid "OSS: only for these tax classes"
+msgstr ""
+
+#: src/Settings/ProPreview.php:286
+msgid ""
+"Leave empty to use OSS for every order from another EU country. Otherwise "
+"OSS is used only when the order has a product in one of the chosen classes."
+msgstr ""
+
+#: src/Settings/ProPreview.php:291
+msgid "OSS: ask the buyer to confirm the location"
+msgstr ""
+
+#: src/Settings/ProPreview.php:292
+msgid ""
+"When the country of the buyer IP address differs from the billing country, "
+"the buyer confirms at checkout that they live there. The confirmation is "
+"kept with the order as evidence."
+msgstr ""
+
+#: src/Settings/ProPreview.php:298 src/Settings/ProPreview.php:309
+msgid "Warehouse"
+msgstr ""
+
+#: src/Settings/ProPreview.php:299
+msgid ""
+"Stock levels follow the warehouse in Fakturownia. Every product gets a field "
+"for its Fakturownia product ID."
+msgstr ""
+
+#: src/Settings/ProPreview.php:303
+msgid "Keep stock levels in step with Fakturownia"
+msgstr ""
+
+#: src/Settings/ProPreview.php:304
+msgid ""
+"Sold items are taken off the warehouse in Fakturownia and stock changes "
+"there are copied to the shop."
+msgstr ""
+
+#: src/Settings/ProPreview.php:310
+msgid ""
+"The warehouse that documents are issued from. Products are matched by their "
+"Fakturownia product ID or by the SKU."
+msgstr ""
+
+#: src/Settings/ProPreview.php:315
+msgid "Keep prices in step with Fakturownia"
+msgstr ""
+
+#: src/Settings/ProPreview.php:316
+msgid ""
+"A price changed in the shop is sent to Fakturownia, and a price changed "
+"there is copied to the shop."
+msgstr ""
+
+#: src/Settings/ProPreview.php:339
+msgid "Details of the Pro version"
+msgstr ""
+
+#: src/Settings/ProPreview.php:341
+msgid "These options are available in the Pro version."
+msgstr ""
+
+#: src/Settings/ProPreview.php:392
+msgid "Webhook address"
+msgstr ""
+
+#: src/Settings/ProPreview.php:394
+msgid ""
+"In Fakturownia, add a webhook for product changes that calls this address."
+msgstr ""
+
+#: src/Settings/ProPreview.php:399
+msgid "Tools"
+msgstr ""
+
+#: src/Settings/ProPreview.php:399
+msgid "Test the connection"
+msgstr ""
+
+#: src/Settings/ProPreview.php:399
+msgid "Sync stock now"
+msgstr ""
+
+#: src/Settings/ProPreview.php:459
+msgid "Standard"
+msgstr ""
+
+#: src/Settings/ProPreview.php:471
+msgid "Not chosen"
+msgstr ""

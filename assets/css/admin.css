@@ -1,0 +1,402 @@
+/*
+ * Dowilo Integration for Fakturownia: admin styles.
+ * Unminified source; nothing is generated or bundled.
+ */
+
+/* ---------- Settings screen ---------- */
+
+.dwl-wrap {
+	max-width: 1080px;
+	--dwl-ink: #17252a;
+	--dwl-muted: #5b6b70;
+	--dwl-line: #dfe6e8;
+	--dwl-accent: #0f7f6e;
+	--dwl-accent-dark: #0f4c4a;
+	--dwl-accent-soft: #e5f2ef;
+	--dwl-warn: #9a6700;
+	--dwl-warn-soft: #fff6dd;
+	--dwl-bad: #b42318;
+	--dwl-bad-soft: #fdecea;
+}
+
+.dwl-header {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 18px 0 14px;
+	padding: 18px 22px;
+	background: var(--dwl-ink);
+	border-radius: 10px;
+	color: #fff;
+}
+
+.dwl-header__mark {
+	flex-shrink: 0;
+	padding: 6px;
+	box-sizing: content-box;
+	background: #fff;
+	border-radius: 10px;
+}
+
+.dwl-header__copy {
+	flex: 1;
+	min-width: 0;
+}
+
+.dwl-header__title {
+	margin: 0 0 2px;
+	font-size: 18px;
+	font-weight: 600;
+	color: #fff;
+}
+
+.dwl-header__text {
+	margin: 0;
+	color: #b9c7ca;
+}
+
+.dwl-pill {
+	flex-shrink: 0;
+	padding: 5px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #33464b;
+	color: #dbe5e7;
+}
+
+.dwl-pill--ok {
+	background: var(--dwl-accent);
+	color: #fff;
+}
+
+.dwl-layout {
+	display: grid;
+	grid-template-columns: 200px minmax(0, 1fr);
+	gap: 18px;
+	align-items: start;
+}
+
+.dwl-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.dwl-nav__item {
+	display: block;
+	padding: 10px 14px;
+	border-radius: 8px;
+	color: var(--dwl-ink);
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.dwl-nav__item:hover,
+.dwl-nav__item:focus {
+	background: #fff;
+	color: var(--dwl-accent);
+}
+
+.dwl-nav__item.is-active {
+	background: #fff;
+	box-shadow: inset 3px 0 0 var(--dwl-accent);
+	color: var(--dwl-accent);
+	font-weight: 600;
+}
+
+.dwl-card {
+	padding: 24px 28px;
+	background: #fff;
+	border: 1px solid var(--dwl-line);
+	border-radius: 10px;
+}
+
+.dwl-card__title {
+	margin: 0 0 4px;
+	padding: 0;
+	font-size: 20px;
+	color: var(--dwl-ink);
+}
+
+.dwl-lead {
+	margin: 0 0 22px;
+	color: var(--dwl-muted);
+	font-size: 14px;
+}
+
+.dwl-field {
+	display: grid;
+	grid-template-columns: 220px minmax(0, 1fr);
+	gap: 8px 24px;
+	padding: 14px 0;
+	border-top: 1px solid var(--dwl-line);
+}
+
+.dwl-field:first-of-type {
+	border-top: 0;
+}
+
+.dwl-field__label label {
+	font-weight: 600;
+	color: var(--dwl-ink);
+}
+
+.dwl-field input[type="text"],
+.dwl-field input[type="password"],
+.dwl-field input[type="number"],
+.dwl-field select,
+.dwl-field textarea {
+	max-width: 100%;
+}
+
+.dwl-secret {
+	-webkit-text-security: disc;
+	text-security: disc;
+}
+
+.dwl-field input.regular-text {
+	width: 25em;
+	max-width: 100%;
+}
+
+.dwl-help {
+	margin: 6px 0 0;
+	color: var(--dwl-muted);
+	font-size: 13px;
+}
+
+.dwl-tags {
+	margin: 4px 0 0;
+	color: var(--dwl-muted);
+	font-size: 12px;
+	line-height: 1.9;
+}
+
+.dwl-check {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.dwl-notice {
+	margin: 0 0 14px;
+	padding: 12px 16px;
+	background: var(--dwl-warn-soft);
+	border-left: 4px solid var(--dwl-warn);
+	border-radius: 4px;
+	color: #4d3800;
+}
+
+.dwl-actions {
+	margin: 22px 0 0;
+	padding-top: 18px;
+	border-top: 1px solid var(--dwl-line);
+}
+
+.dwl-wrap .button-primary {
+	background: var(--dwl-accent);
+	border-color: var(--dwl-accent);
+	color: #fff;
+}
+
+.dwl-wrap .button-primary:hover,
+.dwl-wrap .button-primary:focus {
+	background: var(--dwl-accent-dark);
+	border-color: var(--dwl-accent-dark);
+	color: #fff;
+}
+
+.dwl-wrap .button:not(.button-primary) {
+	color: var(--dwl-accent-dark);
+	border-color: var(--dwl-accent);
+	background: #fff;
+}
+
+.dwl-wrap .button:not(.button-primary):hover,
+.dwl-wrap .button:not(.button-primary):focus {
+	background: var(--dwl-accent-soft);
+	border-color: var(--dwl-accent-dark);
+	color: var(--dwl-accent-dark);
+}
+
+.dwl-test-result {
+	margin-left: 8px;
+	font-weight: 600;
+}
+
+.dwl-test-result.is-ok {
+	color: var(--dwl-accent);
+}
+
+.dwl-test-result.is-error {
+	color: var(--dwl-bad);
+}
+
+@media screen and (max-width: 782px) {
+	.dwl-layout,
+	.dwl-field {
+		grid-template-columns: 1fr;
+	}
+
+	.dwl-nav {
+		flex-flow: row wrap;
+	}
+}
+
+/* ---------- Order screen box ---------- */
+
+.dwl-box__status {
+	margin: 0 0 4px;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: #5b6b70;
+}
+
+.dwl-box__status--ok {
+	color: #0f766e;
+}
+
+.dwl-box__number {
+	margin: 0 0 10px;
+	font-size: 16px;
+	font-weight: 600;
+	word-break: break-all;
+}
+
+.dwl-box__buttons .button {
+	margin: 0 4px 4px 0;
+}
+
+.dwl-box__warning,
+.dwl-box__error {
+	margin: 0 0 10px;
+	padding: 8px 10px;
+	border-left: 4px solid #9a6700;
+	background: #fff6dd;
+	color: #4d3800;
+}
+
+.dwl-box__error {
+	border-left-color: #b42318;
+	background: #fdecea;
+	color: #5c130d;
+}
+
+.dwl-box__details {
+	margin: 0 0 12px;
+}
+
+.dwl-box__details summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.dwl-box__details label {
+	display: block;
+	margin: 8px 0 2px;
+	font-weight: 600;
+}
+
+.dwl-box__details input,
+.dwl-box__details textarea {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.dwl-box__message {
+	margin: 8px 0 0;
+}
+
+.dwl-box__message.is-error {
+	color: #b42318;
+}
+
+/* ---------- Order list ---------- */
+
+.dwl-muted {
+	color: #98a6aa;
+}
+
+.dwl-list-link {
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.dwl-list-link--warn {
+	color: #b42318;
+	font-weight: 700;
+}
+
+.dwl-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background: var(--dwl-accent-soft);
+	color: var(--dwl-accent);
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.6;
+	vertical-align: middle;
+}
+
+.dwl-preview {
+	opacity: 0.55;
+	pointer-events: none;
+	user-select: none;
+}
+
+.dwl-box__preview {
+	margin: 12px 0 0;
+	padding-top: 8px;
+	border-top: 1px solid var(--dwl-line, #dfe6e8);
+	color: #8c8f94;
+	font-size: 12px;
+}
+
+#woocommerce-product-data p.form-field.dwl-product-hint {
+	padding-left: 12px;
+	color: #8c8f94;
+	font-size: 12px;
+}
+
+.dwl-checks { display: flex; flex-direction: column; gap: 6px; }
+
+.dwl-list-docs { display:block; margin-top:2px; font-size:12px; }
+.dwl-list-docs a { display:block; }
+
+/* Header: link to the documentation. */
+.dwl-header__docs {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 12px;
+	border: 1px solid rgba(255, 255, 255, 0.28);
+	border-radius: 8px;
+	color: #fff;
+	font-weight: 500;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.dwl-header__docs:hover,
+.dwl-header__docs:focus {
+	border-color: #fff;
+	background: rgba(255, 255, 255, 0.1);
+	color: #fff;
+}
+
+.dwl-header__docs .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+@media screen and (max-width: 600px) {
+	.dwl-header {
+		flex-wrap: wrap;
+	}
+}

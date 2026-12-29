@@ -1,0 +1,79 @@
+/* Closable banner about the Pro version. */
+/* The long selector outranks the notice spacing WooCommerce sets on its own screens. */
+body.wp-admin div.notice.dwl-promo {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px 18px;
+	margin: 16px 0;
+	padding: 16px 20px;
+	background: #0f4c4a;
+	border: 0;
+	border-radius: 10px;
+	color: #fff;
+}
+
+.dwl-promo__mark {
+	flex-shrink: 0;
+	padding: 6px;
+	background: #fff;
+	border-radius: 10px;
+}
+
+.dwl-promo__copy {
+	flex: 1;
+	min-width: 260px;
+}
+
+.notice.dwl-promo .dwl-promo__title {
+	margin: 0 0 2px;
+	padding: 0;
+	font-size: 15px;
+	font-weight: 600;
+	color: #fff;
+}
+
+.notice.dwl-promo .dwl-promo__text {
+	margin: 0;
+	padding: 0;
+	color: #cfe0de;
+}
+
+.dwl-promo__actions {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 8px;
+}
+
+.notice.dwl-promo a.dwl-promo__button {
+	padding: 8px 16px;
+	background: #fff;
+	border-radius: 8px;
+	color: #0f4c4a;
+	font-weight: 600;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.notice.dwl-promo a.dwl-promo__button:hover,
+.notice.dwl-promo a.dwl-promo__button:focus {
+	background: #e5f2ef;
+	color: #0f4c4a;
+}
+
+.dwl-promo__close {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	font-size: 12px;
+}
+
+.notice.dwl-promo .dwl-promo__close a {
+	color: #cfe0de;
+}
+
+.notice.dwl-promo .dwl-promo__close a:hover,
+.notice.dwl-promo .dwl-promo__close a:focus {
+	color: #fff;
+}
